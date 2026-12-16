@@ -1,6 +1,6 @@
 
 export default function Home() {
-  return (
+  return ( 
     <main style={{
       background: "#f6f3ed",
       color: "#20201d",
