@@ -58,7 +58,7 @@ export default function Home() {
           textDecoration: "none",
           marginTop: "20px"
         }}>
-          EXPLORE ARTWORK
+          EXPLORE ARTWORK 
         </a>
       </section>
 
